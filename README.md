@@ -24,7 +24,7 @@ Add this repository to your flake inputs:
 }
 ```
 
-Optionally, you can utilize my cache. Do a rebuild once after adding this:
+Optionally, you can utilize my cache. Builds are available only for `x86_64-linux`. Do a rebuild once after adding this:
 
 ```nix
 {
@@ -58,6 +58,7 @@ Then all the packages can be used directly from inputs, through `legacyPackages`
 
 ### Regular packages
 
+These packages are either not available in nixpkgs or their derivation has been modified here.
 Available via `legacyPackages` as well as the `default` overlay.
 
 | Package                                                                                                                            | Status                         |
@@ -66,9 +67,18 @@ Available via `legacyPackages` as well as the `default` overlay.
 | [`libfprint-focaltech-2808-a658`](https://github.com/Varrkan82/RTS5811-FT9366-fingerprint-linux-driver-with-VID-2808-and-PID-a658) | Pinned                         |
 | [`org.freedesktop.FileManager1.common`](https://github.com/boydaihungst/org.freedesktop.FileManager1.common)                       | Auto updated                   |
 
+### "Nixpkgs but more unstable" packages
+
+These packages are available in nixpkgs but this repo tracks their source directly.
+Available via `legacyPackages` as well as the `vpkgsUnstable` overlay, under `vpkgsUnstable` namespace.
+
+| Package                                         | Status       |
+| ----------------------------------------------- | ------------ |
+| [`tack`](https://github.com/manic-systems/tack) | Auto updated |
+
 ### Espanso packages
 
-Available only through `legacyPackages.espansoPackages.<package>`.
+Available only through `legacyPackages` under `espansoPackages` namespace.
 
 | Package                                                                         | Status |
 | ------------------------------------------------------------------------------- | ------ |
@@ -80,7 +90,7 @@ Available only through `legacyPackages.espansoPackages.<package>`.
 
 ### Fonts
 
-Available only through `legacyPackages.fonts.<package>`.
+Available only through `legacyPackages` under `fonts` namespace.
 
 | Package                                                                                      | Status |
 | -------------------------------------------------------------------------------------------- | ------ |
@@ -89,7 +99,7 @@ Available only through `legacyPackages.fonts.<package>`.
 
 ### Yazi plugins
 
-Available only through `legacyPackages.yaziPlugins.<package>`.
+Available only through `legacyPackages` under `yaziPlugins` namespace.
 
 | Package                                                                           | Status       |
 | --------------------------------------------------------------------------------- | ------------ |
@@ -101,7 +111,7 @@ Available only through `legacyPackages.yaziPlugins.<package>`.
 
 ### Zotero addons
 
-Available only through `legacyPackages.zoteroAddons.<package>`.
+Available only through `legacyPackages` under `zoteroAddons` namespace.
 
 | Package                                                                      | Status                         |
 | ---------------------------------------------------------------------------- | ------------------------------ |

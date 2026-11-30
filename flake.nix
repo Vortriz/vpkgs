@@ -19,18 +19,37 @@
                 ];
 
                 flake = {
-                    overlays.default =
-                        final: prev:
-                        (prev.lib.packagesFromDirectoryRecursive {
-                            callPackage = prev.lib.callPackageWith (
-                                final
-                                // {
-                                    inherit inputs;
-                                    inherit (utils) timestampToDate;
-                                }
-                            );
-                            directory = ./pkgs/by-name;
-                        });
+                    overlays = {
+                        default =
+                            final: prev:
+                            (prev.lib.packagesFromDirectoryRecursive {
+                                callPackage = prev.lib.callPackageWith (
+                                    final
+                                    // {
+                                        inherit inputs;
+                                        inherit (utils) timestampToDate;
+                                    }
+                                );
+                                directory = ./pkgs/by-name;
+                            });
+
+                        vpkgsUnstable = final: prev: {
+                            vpkgsUnstable =
+                                # taken from diniamo/niqspkgs
+                                let
+                                    fromInputs = [
+                                        "tack"
+                                    ];
+                                    inherit (prev.stdenv.hostPlatform) system;
+                                in
+                                builtins.listToAttrs (
+                                    map (input: {
+                                        name = input;
+                                        value = inputs.${input}.packages.${system}.default;
+                                    }) fromInputs
+                                );
+                        };
+                    };
 
                     homeModules = import ./modules/home-manager;
                 };

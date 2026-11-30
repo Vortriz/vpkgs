@@ -1,4 +1,10 @@
-{ inputs, utils, ... }: {
+{
+    inputs,
+    self,
+    utils,
+    ...
+}:
+{
     perSystem =
         {
             lib,
@@ -49,10 +55,8 @@
             };
 
             legacyPackages =
-                packagesFromDirectoryRecursive {
-                    inherit callPackage;
-                    directory = ./pkgs/by-name;
-                }
+                (self.overlays.default pkgs pkgs)
+                // (self.overlays.vpkgsUnstable pkgs pkgs)
                 // {
                     espansoPackages = packagesFromDirectoryRecursive {
                         inherit callPackage;
