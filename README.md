@@ -85,47 +85,51 @@ Available via `legacyPackages` as well as the `vpkgsUnstable` overlay, under `vp
 ### Espanso packages
 
 Available only through `legacyPackages` under `espansoPackages` namespace.
+All are pinned.
 
-| Package                                                                         | Status |
-| ------------------------------------------------------------------------------- | ------ |
-| [`actually-all-emojis-spaces`](https://github.com/jobiewong/espanso-emojis)     | Pinned |
-| [`greek-letters-improved`](https://github.com/jpmvferreira/espanso-mega-pack)   | Pinned |
-| [`lower-upper`](https://github.com/anthonygraignic/espanso-package-lower-upper) | Pinned |
-| [`math-symbols`](https://github.com/jpmvferreira/espanso-mega-pack)             | Pinned |
-| [`super-sub-scripts`](https://github.com/jpmvferreira/espanso-mega-pack)        | Pinned |
+| Package                                                                         |
+| ------------------------------------------------------------------------------- |
+| [`actually-all-emojis-spaces`](https://github.com/jobiewong/espanso-emojis)     |
+| [`greek-letters-improved`](https://github.com/jpmvferreira/espanso-mega-pack)   |
+| [`lower-upper`](https://github.com/anthonygraignic/espanso-package-lower-upper) |
+| [`math-symbols`](https://github.com/jpmvferreira/espanso-mega-pack)             |
+| [`super-sub-scripts`](https://github.com/jpmvferreira/espanso-mega-pack)        |
 
 ### Fonts
 
 Available only through `legacyPackages` under `fonts` namespace.
+All are pinned.
 
-| Package                                                                                      | Status |
-| -------------------------------------------------------------------------------------------- | ------ |
-| [`HelveticaNeueCyr`](https://github.com/Vortriz/fonts)                                       | Pinned |
-| [`SFMono-Nerd-Font-Ligaturized`](https://github.com/shaunsingh/SFMono-Nerd-Font-Ligaturized) | Pinned |
+| Package                                                                                      |
+| -------------------------------------------------------------------------------------------- |
+| [`HelveticaNeueCyr`](https://github.com/Vortriz/fonts)                                       |
+| [`SFMono-Nerd-Font-Ligaturized`](https://github.com/shaunsingh/SFMono-Nerd-Font-Ligaturized) |
 
 ### Yazi plugins
 
 Available only through `legacyPackages` under `yaziPlugins` namespace.
+All are auto updated.
 
-| Package                                                                           | Status       |
-| --------------------------------------------------------------------------------- | ------------ |
-| [`bunny`](https://github.com/stelcodes/bunny.yazi)                                | Auto updated |
-| [`custom-shell`](https://github.com/AnirudhG07/custom-shell.yazi)                 | Auto updated |
-| [`enhance-piper`](https://github.com/boydaihungst/enhance-piper.yazi)             | Auto updated |
-| [`file-extra-metadata`](https://github.com/boydaihungst/file-extra-metadata.yazi) | Auto updated |
-| [`what-size`](https://github.com/pirafrank/what-size.yazi)                        | Auto updated |
+| Package                                                                           |
+| --------------------------------------------------------------------------------- |
+| [`bunny`](https://github.com/stelcodes/bunny.yazi)                                |
+| [`custom-shell`](https://github.com/AnirudhG07/custom-shell.yazi)                 |
+| [`enhance-piper`](https://github.com/boydaihungst/enhance-piper.yazi)             |
+| [`file-extra-metadata`](https://github.com/boydaihungst/file-extra-metadata.yazi) |
+| [`what-size`](https://github.com/pirafrank/what-size.yazi)                        |
 
 ### Zotero addons
 
 Available only through `legacyPackages` under `zoteroAddons` namespace.
+All are auto updated to their latest stable release.
 
-| Package                                                                      | Status                         |
-| ---------------------------------------------------------------------------- | ------------------------------ |
-| [`zotero-better-bibtex`](https://github.com/retorquere/zotero-better-bibtex) | Auto updated (stable releases) |
-| [`zotero-scihub`](https://github.com/ethanwillis/zotero-scihub)              | Auto updated (stable releases) |
-| [`zotero-scipdf`](https://github.com/syt2/zotero-scipdf)                     | Auto updated (stable releases) |
-| [`zotlit`](https://github.com/aidenlx/zotlit)                                | Auto updated (stable releases) |
-| [`zotmoov`](https://github.com/wileyyugioh/zotmoov)                          | Auto updated (stable releases) |
+| Package                                                                      |
+| ---------------------------------------------------------------------------- |
+| [`zotero-better-bibtex`](https://github.com/retorquere/zotero-better-bibtex) |
+| [`zotero-scihub`](https://github.com/ethanwillis/zotero-scihub)              |
+| [`zotero-scipdf`](https://github.com/syt2/zotero-scipdf)                     |
+| [`zotlit`](https://github.com/aidenlx/zotlit)                                |
+| [`zotmoov`](https://github.com/wileyyugioh/zotmoov)                          |
 
 ## Modules
 
