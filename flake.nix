@@ -33,7 +33,7 @@
                                 directory = ./pkgs/by-name;
                             });
 
-                        vpkgsUnstable = final: prev: {
+                        vpkgsUnstable = _final: prev: {
                             vpkgsUnstable =
                                 # taken from diniamo/niqspkgs
                                 let
