@@ -50,7 +50,11 @@
                                         name = input;
                                         value = inputs.${input}.packages.${system}.default;
                                     }) fromInputs
-                                );
+                                )
+                                // (with inputs.niri.packages.${system}; {
+                                    niri = niri-unstable;
+                                    xwayland-satellite = xwayland-satellite-unstable;
+                                });
                         };
                     };
 

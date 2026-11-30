@@ -1,30 +1,12 @@
-# tack pins
-# edit by hand or with tack add / rm / alias
-# nix reads pins.lock.json
-# this file drives tack update
-
-# shorturl schemes
-# scheme rest expands rest into {path}
 [shorturls]
 gh = "github:{path}"
 
-# all_follow maps input names to the top-level pin they follow
-# opt out per-input with exclude_follow
 [all_follow]
 nixpkgs = "nixpkgs"
-# nixpkgs = ["nixpkgs-stable", "nixpkgs-unstable"]
 
-# inputs.<name> fields
-#   url             required, shorturl ok, ?rev=<sha> pins an exact commit
-#   type            flake (default), fetch, or fixed
-#   flake           legacy false means type = "fetch"
-#   follows         { child = "pin" } override map
-#   exclude_follow  all_follow names to skip
-#   dir             subdir holding flake.nix
-#   submodules      fetch git submodules
-#   unpack          fixed-only tarball or file
 [inputs]
 
+# core
 [inputs.nixpkgs]
 url = "gh:nixos/nixpkgs/nixpkgs-unstable"
 
@@ -37,9 +19,7 @@ url = "gh:numtide/treefmt-nix"
 [inputs.flake-parts]
 url = "gh:hercules-ci/flake-parts"
 
-[inputs.tack]
-url = "gh:manic-systems/tack"
-
+# by-name packages
 [inputs.doi2bib3]
 url = "gh:archisman-panigrahi/doi2bib3"
 type = "fetch"
@@ -49,6 +29,7 @@ tag = "v{version}"
 url = "gh:boydaihungst/org.freedesktop.FileManager1.common"
 type = "fetch"
 
+# yaziPlugins
 [inputs."bunny.yazi"]
 url = "gh:stelcodes/bunny.yazi"
 type = "fetch"
@@ -69,6 +50,7 @@ type = "fetch"
 url = "gh:pirafrank/what-size.yazi"
 type = "fetch"
 
+# zoteroAddons
 [inputs.zotero-better-bibtex]
 url = "https://github.com/retorquere/zotero-better-bibtex/releases/download/v{version}/zotero-better-bibtex-{version}.xpi"
 type = "fixed"
@@ -93,6 +75,14 @@ tag = "zt-{version}"
 url = "https://github.com/wileyyugioh/zotmoov/releases/download/{version}/zotmoov-{version}-fx.xpi"
 type = "fixed"
 tag = "{version}"
+
+# vpkgsUnstable
+[inputs.niri]
+url = "git+https://codeberg.org/bananad3v/niri-nix"
+
+[inputs.tack]
+url = "gh:manic-systems/tack"
+
 
 [tack]
 recomposable = true

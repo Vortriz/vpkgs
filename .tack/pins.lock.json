@@ -7,6 +7,7 @@
     "file-extra-metadata.yazi": "github:boydaihungst/file-extra-metadata.yazi",
     "filemanager1-common": "github:boydaihungst/org.freedesktop.FileManager1.common",
     "flake-parts": "github:hercules-ci/flake-parts",
+    "niri": "git+https://codeberg.org/bananad3v/niri-nix",
     "nixpkgs": "github:nixos/nixpkgs/nixpkgs-unstable",
     "systems": "github:nix-systems/x86_64-linux",
     "tack": "github:manic-systems/tack",
@@ -99,6 +100,14 @@
     "rev": "ea2630b7470978622c7689a1ff75d2b389175399",
     "narHash": "sha256-V1h85lUaJBQoHFrB2vpXZOE0Ju1MYSnIpsehoVZYlDo=",
     "lastModified": 1793576659
+  },
+  "niri": {
+    "type": "git",
+    "url": "https://codeberg.org/bananad3v/niri-nix",
+    "ref": "HEAD",
+    "rev": "2bf797ee5a2fa16b5699b9dc582350654d342b72",
+    "narHash": "sha256-tp8aArbo2blNkTbKw27/fWFO2gLtgRqJT+2lXyXAkxw=",
+    "lastModified": 1794096592
   },
   "nixpkgs": {
     "type": "github",

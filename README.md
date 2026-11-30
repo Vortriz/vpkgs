@@ -76,9 +76,11 @@ Available via `legacyPackages` as well as the `default` overlay.
 These packages are available in nixpkgs but this repo tracks their source directly.
 Available via `legacyPackages` as well as the `vpkgsUnstable` overlay, under `vpkgsUnstable` namespace.
 
-| Package                                         | Status       |
-| ----------------------------------------------- | ------------ |
-| [`tack`](https://github.com/manic-systems/tack) | Auto updated |
+| Package                                                          |
+| ---------------------------------------------------------------- | 
+| [`niri`](https://codeberg.org/BANanaD3V/niri-nix/)               |
+| [`tack`](https://github.com/manic-systems/tack)                  |
+| [`xwayland-satellite`](https://codeberg.org/BANanaD3V/niri-nix/) |
 
 ### Espanso packages
 
