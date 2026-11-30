@@ -6,32 +6,34 @@
         let
             inputs = (import ./.tack) { overrides = args.tackOverrides or { }; };
         in
-        inputs.flake-parts.lib.mkFlake { inherit inputs self; } {
-            systems = import inputs.systems;
+        inputs.flake-parts.lib.mkFlake { inherit inputs self; } (
+            { utils, ... }: {
+                systems = import inputs.systems;
 
-            _module.args.utils = import ./utils.nix;
+                _module.args.utils = import ./utils.nix;
 
-            imports = [
-                ./packages.nix
-                ./devshell.nix
-                ./treefmt.nix
-            ];
+                imports = [
+                    ./packages.nix
+                    ./devshell.nix
+                    ./treefmt.nix
+                ];
 
-            flake = {
-                overlays.default =
-                    final: prev:
-                    (prev.lib.packagesFromDirectoryRecursive {
-                        callPackage = prev.lib.callPackageWith (
-                            final
-                            // {
-                                inherit inputs;
-                                inherit (self._module.args.utils) timestampToDate;
-                            }
-                        );
-                        directory = ./pkgs/by-name;
-                    });
+                flake = {
+                    overlays.default =
+                        final: prev:
+                        (prev.lib.packagesFromDirectoryRecursive {
+                            callPackage = prev.lib.callPackageWith (
+                                final
+                                // {
+                                    inherit inputs;
+                                    inherit (utils) timestampToDate;
+                                }
+                            );
+                            directory = ./pkgs/by-name;
+                        });
 
-                homeModules = import ./modules/home-manager;
-            };
-        };
+                    homeModules = import ./modules/home-manager;
+                };
+            }
+        );
 }
