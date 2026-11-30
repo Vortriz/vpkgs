@@ -4,7 +4,10 @@
     outputs =
         { self, ... }@args:
         let
-            inputs = (import ./.tack) { overrides = args.tackOverrides or { }; };
+            inputs = (import ./.tack) {
+                overrides = args.tackOverrides or { };
+                flakeInputs = args;
+            };
         in
         inputs.flake-parts.lib.mkFlake { inherit inputs self; } (
             { utils, ... }: {
@@ -55,4 +58,12 @@
                 };
             }
         );
+
+    inputs = {
+        empty = {
+            url = "file:///dev/null";
+            flake = false;
+        };
+        nixpkgs.follows = "empty";
+    };
 }

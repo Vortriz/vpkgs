@@ -18,6 +18,10 @@ Add this repository to your flake inputs:
         nixpkgs.url = "github:NixOS/nixpkgs?ref=nixos-unstable";
 
         vpkgs.url = "github:Vortriz/vpkgs";
+        # vpkgs.inputs.nixpkgs.follows = "nixpkgs";
+        # uncomment the above line if you don't want to utilize
+        # my cache (instructions given below)
+
         # Other inputs
         # ...
     };
