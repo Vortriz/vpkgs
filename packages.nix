@@ -44,7 +44,6 @@
                 inherit inputs;
                 inherit (utils) timestampToDate;
             };
-            callPackage = lib.callPackageWith base;
             callYaziPlugin = lib.callPackageWith (base // { inherit (pkgs.yaziPlugins) mkYaziPlugin; });
             callZoteroAddon = lib.callPackageWith (base // { inherit mkZoteroAddon; });
         in
@@ -59,13 +58,13 @@
                 // (self.overlays.vpkgsUnstable pkgs pkgs)
                 // {
                     espansoPackages = packagesFromDirectoryRecursive {
-                        inherit callPackage;
+                        inherit (pkgs) callPackage;
                         directory = ./pkgs/espansoPackages;
                     };
                 }
                 // {
                     fonts = packagesFromDirectoryRecursive {
-                        inherit callPackage;
+                        inherit (pkgs) callPackage;
                         directory = ./pkgs/fonts;
                     };
                 }
