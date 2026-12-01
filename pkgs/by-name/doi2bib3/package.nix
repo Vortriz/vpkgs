@@ -1,14 +1,20 @@
 {
-    inputs,
     lib,
     python3Packages,
+    fetchFromGitHub,
+    nix-update-script,
 }:
 python3Packages.buildPythonApplication {
     pname = "doi2bib3";
-    version = inputs._meta.doi2bib3.version;
+    version = "1.8.1-unstable-2026-11-10";
     pyproject = true;
 
-    src = inputs.doi2bib3;
+    src = fetchFromGitHub {
+        owner = "archisman-panigrahi";
+        repo = "doi2bib3";
+        rev = "6884ed9b730d2ff05f055b976f0e7815120675bf";
+        hash = "sha256-1cooKTy2u2+ouDbBdC9kk18/M9UoUe03YsXqNH2/0d8=";
+    };
 
     build-system = with python3Packages; [
         setuptools
@@ -24,6 +30,10 @@ python3Packages.buildPythonApplication {
     pythonImportsCheck = [
         "doi2bib3"
     ];
+
+    passthru.updateScript = nix-update-script {
+        extraArgs = [ "--version=branch" ];
+    };
 
     meta = {
         description = "DOI/arXiv → BibTeX command line utility";

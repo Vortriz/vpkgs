@@ -2,15 +2,11 @@
   "$declared": {
     "bunny.yazi": "github:stelcodes/bunny.yazi",
     "custom-shell.yazi": "github:AnirudhG07/custom-shell.yazi",
-    "doi2bib3": "github:archisman-panigrahi/doi2bib3",
     "enhance-piper.yazi": "github:boydaihungst/enhance-piper.yazi",
     "file-extra-metadata.yazi": "github:boydaihungst/file-extra-metadata.yazi",
-    "filemanager1-common": "github:boydaihungst/org.freedesktop.FileManager1.common",
     "flake-parts": "github:hercules-ci/flake-parts",
-    "niri": "git+https://codeberg.org/bananad3v/niri-nix",
     "nixpkgs": "github:nixos/nixpkgs/nixpkgs-unstable",
     "systems": "github:nix-systems/x86_64-linux",
-    "tack": "github:manic-systems/tack",
     "treefmt-nix": "github:numtide/treefmt-nix",
     "what-size.yazi": "github:pirafrank/what-size.yazi",
     "zotero-better-bibtex": "https://github.com/retorquere/zotero-better-bibtex/releases/download/v{version}/zotero-better-bibtex-{version}.xpi",
@@ -43,20 +39,6 @@
       "outHash": "sha256-juRdoWHNtPIMqexhUUmyX9bGJq9TJ7Wtv9WXB0BEN+o="
     }
   },
-  "doi2bib3": {
-    "type": "github",
-    "owner": "archisman-panigrahi",
-    "repo": "doi2bib3",
-    "rev": "6884ed9b730d2ff05f055b976f0e7815120675bf",
-    "narHash": "sha256-1cooKTy2u2+ouDbBdC9kk18/M9UoUe03YsXqNH2/0d8=",
-    "lastModified": 1794319350,
-    "archive": {
-      "hash": "sha256-OYrSuGPZCnrorCBMV3rdEAdDbMQKkfsxld6FkiK3S9k=",
-      "outHash": "sha256-hq5bRGZLVfPlp5Q1cRhEiDGACouufUBLnTp7L9TodIg="
-    },
-    "tag": "v1.8.1",
-    "version": "1.8.1"
-  },
   "enhance-piper.yazi": {
     "type": "github",
     "owner": "boydaihungst",
@@ -81,18 +63,6 @@
       "outHash": "sha256-Bchxge6LA8YbkHLjkPUix2b9XwbfmBJqwOntPjBUENI="
     }
   },
-  "filemanager1-common": {
-    "type": "github",
-    "owner": "boydaihungst",
-    "repo": "org.freedesktop.FileManager1.common",
-    "rev": "3254f383d30bf898153b927407f5a20c4ac069f4",
-    "narHash": "sha256-T0KMAAn2lqkgAC66poCOjEebu/uqY3PIGMCe2dCmZRM=",
-    "lastModified": 1794186202,
-    "archive": {
-      "hash": "sha256-ljPOI0GtG2175MrTF8ht3zGoiiSZBcbG89HfjNrzTWA=",
-      "outHash": "sha256-XV6yOS5B6K/3Dvvc+0aP7xFDcGGveHTPqvW74vBd5GQ="
-    }
-  },
   "flake-parts": {
     "type": "github",
     "owner": "hercules-ci",
@@ -100,14 +70,6 @@
     "rev": "ea2630b7470978622c7689a1ff75d2b389175399",
     "narHash": "sha256-V1h85lUaJBQoHFrB2vpXZOE0Ju1MYSnIpsehoVZYlDo=",
     "lastModified": 1793576659
-  },
-  "niri": {
-    "type": "git",
-    "url": "https://codeberg.org/bananad3v/niri-nix",
-    "ref": "HEAD",
-    "rev": "2bf797ee5a2fa16b5699b9dc582350654d342b72",
-    "narHash": "sha256-tp8aArbo2blNkTbKw27/fWFO2gLtgRqJT+2lXyXAkxw=",
-    "lastModified": 1794096592
   },
   "nixpkgs": {
     "type": "github",
@@ -125,15 +87,6 @@
     "rev": "2ecfcac5e15790ba6ce360ceccddb15ad16d08a8",
     "narHash": "sha256-Gtqg8b/v49BFDpDetjclCYXm8mAnTrUzR0JnE2nv5aw=",
     "lastModified": 1680978846
-  },
-  "tack": {
-    "type": "github",
-    "owner": "manic-systems",
-    "repo": "tack",
-    "rev": "056d382c19034d8f17035036da280d33b684319a",
-    "narHash": "sha256-/vlKLlNee7ZIw95mWvyNkEI7vtgykACFGlujcIGhn6o=",
-    "lastModified": 1795937355,
-    "public": true
   },
   "treefmt-nix": {
     "type": "github",

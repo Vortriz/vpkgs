@@ -19,16 +19,6 @@ url = "gh:numtide/treefmt-nix"
 [inputs.flake-parts]
 url = "gh:hercules-ci/flake-parts"
 
-# by-name packages
-[inputs.doi2bib3]
-url = "gh:archisman-panigrahi/doi2bib3"
-type = "fetch"
-tag = "v{version}"
-
-[inputs.filemanager1-common]
-url = "gh:boydaihungst/org.freedesktop.FileManager1.common"
-type = "fetch"
-
 # yaziPlugins
 [inputs."bunny.yazi"]
 url = "gh:stelcodes/bunny.yazi"
@@ -75,13 +65,6 @@ tag = "zt-{version}"
 url = "https://github.com/wileyyugioh/zotmoov/releases/download/{version}/zotmoov-{version}-fx.xpi"
 type = "fixed"
 tag = "{version}"
-
-# vpkgsUnstable
-[inputs.niri]
-url = "git+https://codeberg.org/bananad3v/niri-nix"
-
-[inputs.tack]
-url = "gh:manic-systems/tack"
 
 
 [tack]

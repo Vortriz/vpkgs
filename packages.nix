@@ -5,6 +5,25 @@
     ...
 }:
 {
+    flake = {
+        overlays = {
+            default =
+                _self: super:
+                (super.lib.packagesFromDirectoryRecursive {
+                    inherit (super) callPackage;
+                    directory = ./pkgs/by-name;
+                });
+
+            vpkgsUnstable = _self: super: {
+                vpkgsUnstable = super.lib.packagesFromDirectoryRecursive {
+                    inherit (super) callPackage;
+                    directory = ./pkgs/vpkgsUnstable;
+                };
+            };
+        };
+
+        homeModules = import ./modules/home-manager;
+    };
     perSystem =
         {
             lib,

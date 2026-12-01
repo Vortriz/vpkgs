@@ -1,6 +1,6 @@
-{ inputs, ... }: {
+{
     perSystem =
-        { pkgs, system, ... }:
+        { self', pkgs, ... }:
         {
             devShells.default = pkgs.mkShellNoCC {
                 packages =
@@ -8,10 +8,12 @@
                     [
                         nix-init
                         nix-fast-build
+                        nix-update
                     ]
-                    ++ [ inputs.tack.packages.${system}.default ];
+                    ++ [ self'.legacyPackages.vpkgsUnstable.tack ];
 
                 TACK_NIX_CONF_TOKENS = 1;
+                NIX_PATH = "nixpkgs=${pkgs.path}";
             };
         };
 }

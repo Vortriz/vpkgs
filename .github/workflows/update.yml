@@ -17,10 +17,12 @@ jobs:
                       extra-trusted-public-keys = vortriz.cachix.org-1:j+5MefZe7ymiJVrFW7kgX0maoW/QwxN3EQnDrmd1v2I= cache.manic.systems-1:s6OZanN8Us8vRi0jVivP3qlMn0cYHBjBALKrNe5nH8s=
             - uses: nicknovitski/nix-develop@v1.2.1
 
-            - name: Update tack pins
+            - name: Update package sources
               run: |
+                  bash nix-update.sh
                   tack init --resolver
                   tack update
+                  nix fmt
 
             - name: Build and cache
               env:

@@ -62,25 +62,25 @@ Then all the packages can be used directly from inputs, through `legacyPackages`
 
 ### Regular packages
 
-These packages are either not available in nixpkgs or their derivation has been modified here.
+These packages are not available in nixpkgs.
 Available via `legacyPackages` as well as the `default` overlay.
 
 | Package                                                                                                                            | Status                         |
 | ---------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ |
 | [`doi2bib3`](https://github.com/archisman-panigrahi/doi2bib3)                                                                      | Auto updated (stable releases) |
 | [`libfprint-focaltech-2808-a658`](https://github.com/Varrkan82/RTS5811-FT9366-fingerprint-linux-driver-with-VID-2808-and-PID-a658) | Pinned                         |
-| [`org.freedesktop.FileManager1.common`](https://github.com/boydaihungst/org.freedesktop.FileManager1.common)                       | Auto updated                   |
 
 ### "Nixpkgs but more unstable" packages
 
 These packages are available in nixpkgs but this repo tracks their source directly.
 Available via `legacyPackages` as well as the `vpkgsUnstable` overlay, under `vpkgsUnstable` namespace.
 
-| Package                                                          |
-| ---------------------------------------------------------------- | 
-| [`niri`](https://codeberg.org/BANanaD3V/niri-nix/)               |
-| [`tack`](https://github.com/manic-systems/tack)                  |
-| [`xwayland-satellite`](https://codeberg.org/BANanaD3V/niri-nix/) |
+| Package                                                                                                      |
+| ------------------------------------------------------------------------------------------------------------ |
+| [`niri`](https://codeberg.org/BANanaD3V/niri-nix/)                                                           |
+| [`org-freedesktop-FileManager1-common`](https://github.com/boydaihungst/org.freedesktop.FileManager1.common) |
+| [`tack`](https://github.com/manic-systems/tack)                                                              |
+| [`xwayland-satellite`](https://codeberg.org/BANanaD3V/niri-nix/)                                             |
 
 ### Espanso packages
 
