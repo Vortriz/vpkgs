@@ -18,7 +18,7 @@ niri.overrideAttrs (
         cargoDeps = rustPlatform.importCargoLock {
             lockFile = "${finalAttrs.src}/Cargo.lock";
             outputHashes = {
-              "smithay-0.7.0" = "sha256-Yn7oLcMYLdve2COfYBKyr9zYMvGZBdgPeED2oWM4Vpg=";
+                "smithay-0.7.0" = "sha256-Yn7oLcMYLdve2COfYBKyr9zYMvGZBdgPeED2oWM4Vpg=";
             };
             allowBuiltinFetchGit = true;
         };
