@@ -5,7 +5,7 @@
     nix-update-script,
 }:
 tack.overrideAttrs (
-    finalAttrs: prevAttrs: {
+    _finalAttrs: prevAttrs: {
         version = "2.0.0-unstable-2026-11-30";
 
         src = fetchFromGitHub {
@@ -16,8 +16,7 @@ tack.overrideAttrs (
         };
 
         cargoDeps = rustPlatform.importCargoLock {
-            lockFile = "${finalAttrs.src}/Cargo.lock";
-            allowBuiltinFetchGit = true;
+            lockFile = ./Cargo.lock;
         };
 
         passthru = prevAttrs.passthru // {

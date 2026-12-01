@@ -9,6 +9,7 @@
                         nix-init
                         nix-fast-build
                         nix-update
+                        fish
                     ]
                     ++ [ self'.legacyPackages.vpkgsUnstable.tack ];
 

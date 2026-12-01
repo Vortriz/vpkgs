@@ -5,7 +5,7 @@
     nix-update-script,
 }:
 xwayland-satellite.overrideAttrs (
-    finalAttrs: prevAttrs: {
+    _finalAttrs: prevAttrs: {
         version = "0.8.3-unstable-2026-11-16";
 
         src = fetchFromGitHub {
@@ -16,8 +16,7 @@ xwayland-satellite.overrideAttrs (
         };
 
         cargoDeps = rustPlatform.importCargoLock {
-            lockFile = "${finalAttrs.src}/Cargo.lock";
-            allowBuiltinFetchGit = true;
+            lockFile = ./Cargo.lock;
         };
 
         passthru = prevAttrs.passthru // {

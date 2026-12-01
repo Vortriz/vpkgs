@@ -19,7 +19,7 @@ jobs:
 
             - name: Update package sources
               run: |
-                  bash nix-update.sh
+                  fish nix-update.fish
                   tack init --resolver
                   tack update
                   nix fmt
