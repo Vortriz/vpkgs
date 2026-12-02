@@ -1,5 +1,5 @@
 pkgs: {
-    inherit (pkgs) mkYaziPlugin;
+    inherit (pkgs.yaziPlugins) mkYaziPlugin;
 
     mkZoteroAddon =
         {
