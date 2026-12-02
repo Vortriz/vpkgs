@@ -8,7 +8,7 @@ nixpkgs = "nixpkgs"
 
 # core
 [inputs.nixpkgs]
-url = "gh:nixos/nixpkgs/nixpkgs-unstable"
+url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst"
 
 [inputs.systems]
 url = "gh:nix-systems/x86_64-linux"

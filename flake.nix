@@ -12,12 +12,12 @@
         inputs.flake-parts.lib.mkFlake { inherit inputs self; } {
             systems = import inputs.systems;
 
-            _module.args.utils = import ./utils.nix;
+            _module.args.utils = import ./flake/utils.nix;
 
             imports = [
-                ./packages.nix
-                ./devshell.nix
-                ./treefmt.nix
+                ./flake/packages.nix
+                ./flake/devshell.nix
+                ./flake/treefmt.nix
             ];
         };
 

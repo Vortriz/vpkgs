@@ -9,8 +9,6 @@ mkZoteroAddon {
 
     src = inputs.zotmoov;
 
-    addonId = "zotmoov@wileyy.com";
-
     meta = {
         description = "Mooves attachments and links them";
         homepage = "https://github.com/wileyyugioh/zotmoov";

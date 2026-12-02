@@ -9,8 +9,6 @@ mkZoteroAddon {
 
     src = inputs.zotero-scipdf;
 
-    addonId = "scipdf@ytshen.com";
-
     meta = {
         description = "Download PDF from Sci-Hub automatically (For Zotero7)";
         homepage = "https://github.com/syt2/zotero-scipdf";

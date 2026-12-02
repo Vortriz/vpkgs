@@ -9,8 +9,6 @@ mkZoteroAddon {
 
     src = inputs.zotero-better-bibtex;
 
-    addonId = "better-bibtex@iris-advies.com";
-
     meta = {
         description = "Make Zotero effective for us LaTeX holdouts";
         homepage = "https://github.com/retorquere/zotero-better-bibtex";

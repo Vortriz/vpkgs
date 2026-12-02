@@ -9,8 +9,6 @@ mkZoteroAddon {
 
     src = inputs.zotero-scihub;
 
-    addonId = "scihub@example.com";
-
     meta = {
         description = "A plugin that will automatically download PDFs of zotero items from sci-hub";
         homepage = "https://github.com/ethanwillis/zotero-scihub";
