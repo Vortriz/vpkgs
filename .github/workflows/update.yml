@@ -10,12 +10,7 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - uses: actions/checkout@v7
-            - uses: cachix/install-nix-action@v32
-              with:
-                  extra_nix_config: |
-                      extra-substituters = https://vortriz.cachix.org https://cache.manic.systems
-                      extra-trusted-public-keys = vortriz.cachix.org-1:j+5MefZe7ymiJVrFW7kgX0maoW/QwxN3EQnDrmd1v2I= cache.manic.systems-1:s6OZanN8Us8vRi0jVivP3qlMn0cYHBjBALKrNe5nH8s=
-            - uses: nicknovitski/nix-develop@v1.2.1
+            - uses: ./.github/actions/setup-nix
 
             - name: Update package sources
               run: |
@@ -24,17 +19,9 @@ jobs:
                   tack update
                   nix fmt
 
-            - name: Build and cache
-              env:
-                  CACHIX_AUTH_TOKEN: ${{ secrets.CACHIX_AUTH_TOKEN }}
-              run: |
-                  nix-fast-build \
-                      --no-nom \
-                      --skip-cached \
-                      --retries 3 \
-                      --cachix-cache vortriz \
-                      --systems "x86_64-linux" \
-                      --flake .#legacyPackages
+            - uses: ./.github/actions/build-and-cache
+              with:
+                  cachix-auth-token: ${{ secrets.CACHIX_AUTH_TOKEN }}
 
             - uses: EndBug/add-and-commit@v11.1.1
               with:

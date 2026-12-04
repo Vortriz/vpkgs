@@ -1,0 +1,22 @@
+name: Build and cache
+
+inputs:
+    cachix-auth-token:
+        description: Cachix authentication token
+        required: true
+
+runs:
+    using: composite
+    steps:
+        - name: Build and cache
+          shell: bash
+          env:
+              CACHIX_AUTH_TOKEN: ${{ inputs.cachix-auth-token }}
+          run: |
+              nix-fast-build \
+                  --no-nom \
+                  --skip-cached \
+                  --retries 3 \
+                  --cachix-cache vortriz \
+                  --systems "x86_64-linux" \
+                  --flake .#legacyPackages

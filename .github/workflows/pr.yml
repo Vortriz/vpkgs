@@ -1,0 +1,27 @@
+name: Build, cache, and auto-merge PR
+
+on:
+    pull_request:
+
+permissions:
+    contents: write
+    pull-requests: write
+
+jobs:
+    build-and-merge:
+        if: >-
+            github.event.pull_request.user.login == github.repository_owner &&
+            github.event.pull_request.head.repo.full_name == github.repository
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v7
+            - uses: ./.github/actions/setup-nix
+            - uses: ./.github/actions/build-and-cache
+              with:
+                  cachix-auth-token: ${{ secrets.CACHIX_AUTH_TOKEN }}
+
+            - name: Merge PR
+              env:
+                  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+              run: |
+                  gh pr merge "${{ github.event.pull_request.number }}" --auto --squash --delete-branch

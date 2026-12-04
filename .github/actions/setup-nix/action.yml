@@ -1,0 +1,11 @@
+name: Setup Nix
+
+runs:
+    using: composite
+    steps:
+        - uses: cachix/install-nix-action@v32
+          with:
+              extra_nix_config: |
+                  extra-substituters = https://vortriz.cachix.org
+                  extra-trusted-public-keys = vortriz.cachix.org-1:j+5MefZe7ymiJVrFW7kgX0maoW/QwxN3EQnDrmd1v2I=
+        - uses: nicknovitski/nix-develop@v1.2.1
