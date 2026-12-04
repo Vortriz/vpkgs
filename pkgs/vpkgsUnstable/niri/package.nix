@@ -11,8 +11,8 @@ niri.overrideAttrs (
         src = fetchFromGitHub {
             owner = "niri-wm";
             repo = "niri";
-            rev = "fdc29c3c305b89bf07f9f3c6e27653ad878472be";
-            hash = "sha256-8IbVrWrjgmd25TsgGj0H2N8iiXkWJs0rKMEsSZLt7U0=";
+            rev = "531038d81871ab68c5d279156333ff52bee4df4b";
+            hash = "sha256-aPNggYKRA8cPowey7YDvl7z32atfVi90YDJcBReNJQI=";
         };
 
         cargoDeps = rustPlatform.importCargoLock {
