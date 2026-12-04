@@ -19,10 +19,6 @@ xwayland-satellite.overrideAttrs (
             lockFile = ./Cargo.lock;
         };
 
-        patches = (prevAttrs.patches or [ ]) ++ [
-            ./570.patch
-        ];
-
         passthru = prevAttrs.passthru // {
             updateScript = nix-update-script {
                 extraArgs = [ "--version=branch" ];
