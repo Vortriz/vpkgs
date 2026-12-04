@@ -27,7 +27,7 @@ stdenv.mkDerivation (finalAttrs: {
     src = fetchFromGitHub {
         owner = "Vortriz";
         repo = "Piccolo";
-        rev = "719238bf8e833e08489c6aaafdd35d190afb9acd";
+        rev = "ff0f19f9cfe2ec1f6bba3156380be2bf30522d50";
         hash = "sha256-ltlogbkG8IuVO9jaqWe5fLcVEPdf+twdye2lQWJJYfU=";
     };
 
