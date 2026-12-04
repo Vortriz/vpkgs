@@ -1,0 +1,25 @@
+From 221007fdfcf31de3995257d13675603bbb2db302 Mon Sep 17 00:00:00 2001
+From: awsms <48278661+awsms@users.noreply.github.com>
+Date: Wed, 2 Dec 2026 22:24:28 +0100
+Subject: [PATCH] fix: update systemd notification for sd-notify 0.5
+
+sd-notify 0.5 removed the leading unset_environment argument from notify(). The systemd feature still passed that argument after the dependency update, causing E0061 when the feature is enabled.
+
+Call notify() with only the ready state slice. Verified with cargo build --offline --locked --release --features systemd.
+---
+ src/lib.rs | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/src/lib.rs b/src/lib.rs
+index 8190a5ea..597f9df8 100644
+--- a/src/lib.rs
++++ b/src/lib.rs
+@@ -216,7 +216,7 @@ pub fn main(mut data: impl RunData) -> Option<()> {
+ 
+     #[cfg(feature = "systemd")]
+     {
+-        match sd_notify::notify(true, &[sd_notify::NotifyState::Ready]) {
++        match sd_notify::notify(&[sd_notify::NotifyState::Ready]) {
+             Ok(()) => info!("Successfully notified systemd of ready state."),
+             Err(e) => log::warn!("Systemd notify failed: {e:?}"),
+         }
