@@ -5,7 +5,8 @@ set -l unstable_dir "$repo_root/pkgs/vpkgsUnstable"
 
 # Select list of packages from pkgs/by-name to update
 set -l by_name_packages \
-    doi2bib3
+    doi2bib3 \
+    fxcss
 
 if not command -q nix-update
     echo "error: nix-update not found in PATH (try running inside 'nix develop')" >&2

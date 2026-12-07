@@ -68,6 +68,7 @@ Available via `legacyPackages` as well as the `default` overlay.
 | Package                                                                                                                            | Status                         |
 | ---------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ |
 | [`doi2bib3`](https://github.com/archisman-panigrahi/doi2bib3)                                                                      | Auto updated (stable releases) |
+| [`fxcss`](https://github.com/AdamXweb/fxcss)                                                                                       | Auto updated (stable releases) |
 | [`libfprint-focaltech-2808-a658`](https://github.com/Varrkan82/RTS5811-FT9366-fingerprint-linux-driver-with-VID-2808-and-PID-a658) | Pinned                         |
 | [`piccolo`](https://github.com/Vortriz/Piccolo)                                                                                    | Pinned                         |
 
