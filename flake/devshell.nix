@@ -15,6 +15,8 @@
 
                 TACK_NIX_CONF_TOKENS = 1;
                 NIX_PATH = "nixpkgs=${pkgs.path}";
+
+                shellHook = "git pull";
             };
         };
 }
