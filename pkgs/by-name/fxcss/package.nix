@@ -7,14 +7,14 @@
 }:
 python3Packages.buildPythonApplication (finalAttrs: {
     pname = "fxcss";
-    version = "0.27.0";
+    version = "0.28.0";
     pyproject = true;
 
     src = fetchFromGitHub {
         owner = "AdamXweb";
         repo = "fxcss";
         tag = "v${finalAttrs.version}";
-        hash = "sha256-T4HpjI9WFgxkwoR1ZyaNgTr8ZL4BEdhuaq0mE4yxLa4=";
+        hash = "sha256-TEZnogWL4Aq73dcQ8OGYu8JlnLfVL/93MTwinhGe5Hk=";
     };
 
     build-system = [
