@@ -74,10 +74,10 @@
   },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1138872.9215894a320d/nixexprs.tar.zst?lastModified=1796739320&rev=9215894a320ddc5c43b6bae70a5aee66b7fe061a",
-    "rev": "9215894a320ddc5c43b6bae70a5aee66b7fe061a",
-    "narHash": "sha256-/x8d4PRON8Hla+QqnVZEWD9ltn1/F8QF506et/fsdSc=",
-    "lastModified": 1796739320
+    "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1139721.aa994752b268/nixexprs.tar.zst?lastModified=1796878850&rev=aa994752b26810444f71141fd14eb427c0748824",
+    "rev": "aa994752b26810444f71141fd14eb427c0748824",
+    "narHash": "sha256-qDlAwzbyYrbYm/PIKYPlpLKOV+fi2da5fuK0QT/69SM=",
+    "lastModified": 1796878850
   },
   "systems": {
     "type": "github",
@@ -110,11 +110,11 @@
   },
   "zotero-better-bibtex": {
     "type": "fixed",
-    "url": "https://github.com/retorquere/zotero-better-bibtex/releases/download/v9.0.77/zotero-better-bibtex-9.0.77.xpi",
-    "sha256": "sha256-pfHSuvj/QshXYbej2PZ5n/wwbwgugCTVuDzoDoWSvQs=",
+    "url": "https://github.com/retorquere/zotero-better-bibtex/releases/download/v9.0.80/zotero-better-bibtex-9.0.80.xpi",
+    "sha256": "sha256-cFFuNMs2RM1khNazGXcXs+vllJhWfvlhtzJYmk4M44Q=",
     "unpack": "file",
-    "tag": "v9.0.77",
-    "version": "9.0.77"
+    "tag": "v9.0.80",
+    "version": "9.0.80"
   },
   "zotero-scihub": {
     "type": "fixed",
