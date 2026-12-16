@@ -104,8 +104,17 @@ All are pinned.
 
 | Package                                                                                      |
 | -------------------------------------------------------------------------------------------- |
+| [`Baloo-2`](https://github.com/google/fonts/tree/main/ofl/baloo2)                            |
+| [`Baloo-Bhaina-2`](https://github.com/google/fonts/tree/main/ofl/baloobhaina2)               |
+| [`Goeist`](https://github.com/shadcn-labs/goeist-font)                                       |
+| [`Google-Sans-Flex`](https://github.com/google/fonts/tree/main/ofl/googlesansflex)           |
 | [`HelveticaNeueCyr`](https://github.com/Vortriz/fonts)                                       |
+| [`MicfongSansMath-Rounded`](https://github.com/pseudofractal/fonts)                          |
+| [`National-Park`](https://github.com/google/fonts/tree/main/ofl/nationalpark)                |
+| [`NotoSansMath-Rounded`](https://github.com/pseudofractal/fonts)                             |
 | [`SFMono-Nerd-Font-Ligaturized`](https://github.com/shaunsingh/SFMono-Nerd-Font-Ligaturized) |
+| [`Solway`](https://github.com/google/fonts/tree/main/ofl/solway)                             |
+| [`XCharter-Math-Rounded`](https://github.com/pseudofractal/fonts)                            |
 
 ### Yazi plugins
 
