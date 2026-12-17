@@ -26,6 +26,8 @@ niri.overrideAttrs (
             NIRI_BUILD_VERSION_STRING = finalAttrs.version;
         };
 
+        # [TODO] upstream https://github.com/niri-wm/niri/commit/05a5f8d73eecd359d659975b595129c26b3263cb when new release is cut
+
         passthru = prevAttrs.passthru // {
             updateScript = nix-update-script {
                 extraArgs = [ "--version=branch" ];
