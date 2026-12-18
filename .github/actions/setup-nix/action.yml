@@ -8,4 +8,7 @@ runs:
               extra_nix_config: |
                   extra-substituters = https://vortriz.cachix.org
                   extra-trusted-public-keys = vortriz.cachix.org-1:j+5MefZe7ymiJVrFW7kgX0maoW/QwxN3EQnDrmd1v2I=
+        - name: Materialize tack patched inputs
+          shell: bash
+          run: nix-build .tack -A _patched --no-out-link
         - uses: nicknovitski/nix-develop@v1.2.1
