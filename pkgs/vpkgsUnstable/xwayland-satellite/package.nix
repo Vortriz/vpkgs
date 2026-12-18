@@ -6,13 +6,13 @@
 }:
 xwayland-satellite.overrideAttrs (
     _finalAttrs: prevAttrs: {
-        version = "0.8.3-unstable-2026-12-15";
+        version = "0.8.3-unstable-2026-12-17";
 
         src = fetchFromGitHub {
             owner = "Supreeeme";
             repo = "xwayland-satellite";
-            rev = "3830c86cd16dd5bd96d0b3ae962b2f15240e0304";
-            hash = "sha256-v71YqwIY+WaS693Gclymz4W+QSiLOh16V3zMPrFw1Ac=";
+            rev = "eede1fd60293f2d2b49d4cbd7fb884b493e27854";
+            hash = "sha256-93Knofs1oM9JxC6/+agzL1f+KUGgI3bh4ZFUAVTUxxA=";
         };
 
         cargoDeps = rustPlatform.importCargoLock {

@@ -74,10 +74,10 @@
   },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1143038.082643466abd/nixexprs.tar.zst?lastModified=1797314405&rev=082643466abda56ec087bdb1279e1e1777d9c5ca",
-    "rev": "082643466abda56ec087bdb1279e1e1777d9c5ca",
-    "narHash": "sha256-rrESBejJ76eo7ISTjkVgk3qG+mdCPpFF0JBjiuhNygU=",
-    "lastModified": 1797314405
+    "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1144026.1e69be93f906/nixexprs.tar.zst?lastModified=1797493581&rev=1e69be93f90631933f1b6cb823bc985c152d2575",
+    "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
+    "narHash": "sha256-TqYGLvvevR9E1EF4SG3Juq2yTNZ3bhzbSDR5BchNoX4=",
+    "lastModified": 1797493581
   },
   "systems": {
     "type": "github",
@@ -100,13 +100,14 @@
     "type": "github",
     "owner": "pirafrank",
     "repo": "what-size.yazi",
-    "rev": "1cb456f8c428a393a65708b45b8c56404d52f326",
-    "narHash": "sha256-lhanC44L4haM7cgqCOhfxk0Rpi/FueBgIdXDiXuzevc=",
-    "lastModified": 1788384853,
+    "rev": "777460d62ca69f111ccf96a971f3ab91eb2c497c",
+    "narHash": "sha256-cbmVxvF7ZixL4A1NLn93JqdNZzWUcewHXamakVvt0d8=",
+    "lastModified": 1797508967,
     "archive": {
-      "hash": "sha256-AqaPnv9bcyuPXL82icP9ysiKNsdMXjgDdqGrY2LR8OE=",
-      "outHash": "sha256-JhnAmeJ3xvkz20KWm8O8IZpCzQqcfSHkLq4352J6iHQ="
-    }
+      "hash": "sha256-Cjmj0KqOkwOZyYXym8MaRrr/E6woKFQIUq6wsvuCRSk=",
+      "outHash": "sha256-2NePHxKFASZjOXiqoRPBprNO0iFthemOZ2P0/pgqHOY="
+    },
+    "public": true
   },
   "zotero-better-bibtex": {
     "type": "fixed",
