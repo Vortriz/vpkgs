@@ -4,21 +4,20 @@
     utils,
     ...
 }:
+let
+    byNameAttrs = builtins.attrNames (builtins.readDir ../pkgs/by-name);
+in
 {
     flake = {
         overlays = {
             default =
                 _self: super:
-                (super.lib.packagesFromDirectoryRecursive {
-                    inherit (super) callPackage;
-                    directory = ../pkgs/by-name;
-                });
+                super.lib.genAttrs byNameAttrs (
+                    name: self.legacyPackages.${super.stdenv.hostPlatform.system}.${name}
+                );
 
             vpkgsUnstable = _self: super: {
-                vpkgsUnstable = super.lib.packagesFromDirectoryRecursive {
-                    inherit (super) callPackage;
-                    directory = ../pkgs/vpkgsUnstable;
-                };
+                inherit (self.legacyPackages.${super.stdenv.hostPlatform.system}) vpkgsUnstable;
             };
         };
 
@@ -50,8 +49,16 @@
             };
 
             legacyPackages =
-                (self.overlays.default pkgs pkgs)
-                // (self.overlays.vpkgsUnstable pkgs pkgs)
+                (packagesFromDirectoryRecursive {
+                    inherit (pkgs) callPackage;
+                    directory = ../pkgs/by-name;
+                })
+                // {
+                    vpkgsUnstable = packagesFromDirectoryRecursive {
+                        inherit (pkgs) callPackage;
+                        directory = ../pkgs/vpkgsUnstable;
+                    };
+                }
                 // {
                     espansoPackages = packagesFromDirectoryRecursive {
                         inherit (pkgs) callPackage;
