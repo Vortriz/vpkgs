@@ -6,20 +6,20 @@
 }:
 niri.overrideAttrs (
     finalAttrs: prevAttrs: {
-        version = "26.04-unstable-2026-12-18";
+        version = "26.04-unstable-2026-12-19";
 
         src = fetchFromGitHub {
             owner = "niri-wm";
             repo = "niri";
-            rev = "042784b74fa9bcdb94818cd16d65a983981694e9";
-            hash = "sha256-N5hGbYFRQ2DmlS5fSRsBRCTv/yV5cqJmn9XjEq9Y8OQ=";
+            rev = "5e10102d8fb6c0273ac4993cf025c094972d601e";
+            hash = "sha256-SuBL/9I0OG7dN4e88aXGN/vrXq1u9ndENz5Dd8d6alM=";
         };
 
         cargoDeps = rustPlatform.importCargoLock {
             lockFile = ./Cargo.lock;
             outputHashes = {
                 "libdisplay-info-0.3.0" = "sha256-aP/ZTATArRJDxAf8vXTVBh+UFQTVungUYXk5ifr70rI=";
-                "smithay-0.7.0" = "sha256-xIE9E7KtlZttOfSjlSUK/Jqmqh8nBnwmfk4JCt9Tyho=";
+                "smithay-0.7.0" = "sha256-19kKXUdS/dTRBUkJJoyauS6znT0I7uQcozA5VeNTyo8=";
             };
         };
 
