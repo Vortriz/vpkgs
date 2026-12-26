@@ -74,25 +74,10 @@
   },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1144026.1e69be93f906/nixexprs.tar.zst?lastModified=1797493581&rev=1e69be93f90631933f1b6cb823bc985c152d2575",
-    "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
-    "narHash": "sha256-TqYGLvvevR9E1EF4SG3Juq2yTNZ3bhzbSDR5BchNoX4=",
-    "lastModified": 1797493581,
-    "patched": {
-      "path": "/nix/store/hll2k8ndq2qba31j6h167f173k1dnk8l-source",
-      "narHash": "sha256-bt0DA1wj8V5NKmm6PpShyuYi3veT8vKTur8/QxUfTyU=",
-      "lastModified": 1797493581,
-      "patches": [
-        {
-          "source": "https://github.com/NixOS/nixpkgs/pull/603775",
-          "url": "https://github.com/NixOS/nixpkgs/pull/603775",
-          "file": "patches/nixpkgs/pr-603775.patch",
-          "sha256": "6fd401671517d65888b15fdb702df32cd08230f5ca4c2f14b2758fd8af93b783",
-          "head": "440acae5772d9ded29eb221bad1aea3d0989ff2d"
-        }
-      ],
-      "diff": "1452fbb242d4134d711b424c801a90c9e46fc39672bb18492b373e9ee836d847"
-    }
+    "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1151133.c6886d43ba48/nixexprs.tar.zst?lastModified=1798117420&rev=c6886d43ba48ee635b6fdd0959ce725b4d72efd2",
+    "rev": "c6886d43ba48ee635b6fdd0959ce725b4d72efd2",
+    "narHash": "sha256-Pp3EfeqvOS99ah6ToPRxaZVO2Nim5IKTtqP9lajY4mE=",
+    "lastModified": 1798117420
   },
   "systems": {
     "type": "github",

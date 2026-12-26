@@ -9,7 +9,6 @@ nixpkgs = "nixpkgs"
 # core
 [inputs.nixpkgs]
 url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst"
-patches = ["https://github.com/NixOS/nixpkgs/pull/603775"]
 
 [inputs.systems]
 url = "gh:nix-systems/x86_64-linux"
