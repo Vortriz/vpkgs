@@ -143,10 +143,10 @@
   },
   "zotmoov": {
     "type": "fixed",
-    "url": "https://github.com/wileyyugioh/zotmoov/releases/download/1.2.37/zotmoov-1.2.37-fx.xpi",
-    "sha256": "sha256-VrbZW09viEoXslPYnkqiIYHipO/oGAqHnNAmnR9+MWc=",
+    "url": "https://github.com/wileyyugioh/zotmoov/releases/download/1.2.38/zotmoov-1.2.38-fx.xpi",
+    "sha256": "sha256-8hBdqt32uKmr4UdX0iBFEQMhcUKDc1Y+1MC9H7XYRJc=",
     "unpack": "file",
-    "tag": "1.2.37",
-    "version": "1.2.37"
+    "tag": "1.2.38",
+    "version": "1.2.38"
   }
 }
