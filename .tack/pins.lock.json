@@ -74,10 +74,10 @@
   },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1152040.dc6ea0273c33/nixexprs.tar.zst?lastModified=1798263493&rev=dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0",
-    "rev": "dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0",
-    "narHash": "sha256-9Dq2kXFTMP0NRAIMPKDtOyJBb7jVfp2XY1SnJJqWc7g=",
-    "lastModified": 1798263493
+    "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1153658.f4b8fa8a823e/nixexprs.tar.zst?lastModified=1798438598&rev=f4b8fa8a823ecf1d03837dc35ddc407cd65b441e",
+    "rev": "f4b8fa8a823ecf1d03837dc35ddc407cd65b441e",
+    "narHash": "sha256-vGNGzapoFGhZDRid1KTKmeEmF7hCJL5MJhdQAcIKrQY=",
+    "lastModified": 1798438598
   },
   "systems": {
     "type": "github",
@@ -91,9 +91,9 @@
     "type": "github",
     "owner": "numtide",
     "repo": "treefmt-nix",
-    "rev": "a6b1779a5e91ce6f4533c1dba3317c5f2d71510a",
-    "narHash": "sha256-2Q/NnIZQfZPvRPTXRUA0+3CCPJ8MvgqtYmSM3Q+wz0s=",
-    "lastModified": 1796678579,
+    "rev": "92832c14a6cf82a569141f2b3399acf114c16d33",
+    "narHash": "sha256-/fq1kkwCDiBaVTppsQ7Ql3ksjweIrF8PG2Phs+OlS7c=",
+    "lastModified": 1798583734,
     "public": true
   },
   "what-size.yazi": {
@@ -143,10 +143,10 @@
   },
   "zotmoov": {
     "type": "fixed",
-    "url": "https://github.com/wileyyugioh/zotmoov/releases/download/1.2.38/zotmoov-1.2.38-fx.xpi",
-    "sha256": "sha256-8hBdqt32uKmr4UdX0iBFEQMhcUKDc1Y+1MC9H7XYRJc=",
+    "url": "https://github.com/wileyyugioh/zotmoov/releases/download/1.2.39/zotmoov-1.2.39-fx.xpi",
+    "sha256": "sha256-lfr1Uly2S3NokvH3OJISyQji7kBuR3FXGzM8W4WMJiA=",
     "unpack": "file",
-    "tag": "1.2.38",
-    "version": "1.2.38"
+    "tag": "1.2.39",
+    "version": "1.2.39"
   }
 }
