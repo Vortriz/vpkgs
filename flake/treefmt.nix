@@ -18,7 +18,10 @@
             };
 
             settings = {
-                global.excludes = [ ".tack/*" ];
+                global.excludes = [
+                    ".tack/*"
+                    "**/package-lock.json"
+                ];
 
                 formatter = {
                     deadnix.priority = 1;
