@@ -27,5 +27,6 @@
             flake = false;
         };
         nixpkgs.follows = "empty";
+        systems.follows = "empty";
     };
 }

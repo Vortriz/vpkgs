@@ -17,6 +17,9 @@
         "empty": "empty",
         "nixpkgs": [
           "empty"
+        ],
+        "systems": [
+          "empty"
         ]
       }
     }
