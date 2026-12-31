@@ -6,14 +6,14 @@
 }:
 python3Packages.buildPythonApplication {
     pname = "doi2bib3";
-    version = "1.8.1-unstable-2026-11-10";
+    version = "1.8.5-unstable-2026-12-30";
     pyproject = true;
 
     src = fetchFromGitHub {
         owner = "archisman-panigrahi";
         repo = "doi2bib3";
-        rev = "6884ed9b730d2ff05f055b976f0e7815120675bf";
-        hash = "sha256-1cooKTy2u2+ouDbBdC9kk18/M9UoUe03YsXqNH2/0d8=";
+        rev = "808c876978522531ed00113636d58ba9772d26da";
+        hash = "sha256-U+owzTm5m/gvhsVtPAX8fWYjqydU6fjcV3gtABSyGqI=";
     };
 
     build-system = with python3Packages; [
