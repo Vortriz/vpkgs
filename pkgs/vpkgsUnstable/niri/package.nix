@@ -6,13 +6,13 @@
 }:
 niri.overrideAttrs (
     finalAttrs: prevAttrs: {
-        version = "26.12-unstable-2026-12-29";
+        version = "26.12-unstable-2026-12-31";
 
         src = fetchFromGitHub {
             owner = "niri-wm";
             repo = "niri";
-            rev = "916ab0abcf2f5cb1021fd9c8e10689c01908aa54";
-            hash = "sha256-wEZbbqNJKD1faBXwjys5UPa6My0rahSmk6VC/nAy2A0=";
+            rev = "3f60840880056a66f33aba950c3b2d46b3351ded";
+            hash = "sha256-ql0Xyh3dyH5rqK7X2wP8Blv+XjConK+hxxAC4Jj/i+A=";
         };
 
         cargoDeps = rustPlatform.importCargoLock {
