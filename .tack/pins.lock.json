@@ -111,11 +111,11 @@
   },
   "zotero-better-bibtex": {
     "type": "fixed",
-    "url": "https://github.com/retorquere/zotero-better-bibtex/releases/download/v9.0.81/zotero-better-bibtex-9.0.81.xpi",
-    "sha256": "sha256-9IgWwAU2JAiprA6jUQ+wlkq6XekjMPmIflKV8zvGUmw=",
+    "url": "https://github.com/retorquere/zotero-better-bibtex/releases/download/v9.0.84/zotero-better-bibtex-9.0.84.xpi",
+    "sha256": "sha256-1OuCvBF6nwsOiMor1yxuS7bqqMBclf731U3BzeMPiqM=",
     "unpack": "file",
-    "tag": "v9.0.81",
-    "version": "9.0.81"
+    "tag": "v9.0.84",
+    "version": "9.0.84"
   },
   "zotero-scihub": {
     "type": "fixed",
@@ -127,11 +127,11 @@
   },
   "zotero-scipdf": {
     "type": "fixed",
-    "url": "https://github.com/syt2/zotero-scipdf/releases/download/V8.1.1/sci-pdf.xpi",
-    "sha256": "sha256-fOCH/mzTIsqs53xfd1/5mVKlMU4xBOumbKPglH96nXA=",
+    "url": "https://github.com/syt2/zotero-scipdf/releases/download/V9.0.0/sci-pdf.xpi",
+    "sha256": "sha256-8yJ/VVFS14k85yDjsyeP9j18qSm3BIJmUS+35+EO7yQ=",
     "unpack": "file",
-    "tag": "V8.1.1",
-    "version": "8.1.1"
+    "tag": "V9.0.0",
+    "version": "9.0.0"
   },
   "zotlit": {
     "type": "fixed",
